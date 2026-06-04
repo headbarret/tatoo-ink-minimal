@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/tatoo-ink-minimal/static/css/main.6988b239.css",
+    "main.js": "/tatoo-ink-minimal/static/js/main.e64e342b.js",
+    "index.html": "/tatoo-ink-minimal/index.html",
+    "main.6988b239.css.map": "/tatoo-ink-minimal/static/css/main.6988b239.css.map",
+    "main.e64e342b.js.map": "/tatoo-ink-minimal/static/js/main.e64e342b.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.6988b239.css",
+    "static/js/main.e64e342b.js"
+  ]
+}
